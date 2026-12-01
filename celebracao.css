@@ -105,10 +105,11 @@ main section { padding: 70px 0; }
 .page-dress .info-block .meta-item:first-child { border-top: 0; }
 .dress-palette { display: flex; flex-wrap: wrap; gap: 24px; margin: 22px 0; }
 .dress-swatch { display: flex; align-items: center; gap: 10px; font-size: .875rem; }
-.dress-swatch::before { content: ""; width: 36px; height: 36px; border: 1px solid #cdbfb0; border-radius: 50%; background: white; }
+.dress-swatch::before { content: ""; width: 18px; height: 18px; border: 1px solid #cdbfb0; border-radius: 50%; background: white; }
 .dress-swatch.off-white::before { background: #f7f2e9; }
 .dress-swatch::before { flex-shrink: 0; }
-.wedding-palette { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 20px; }
+.wedding-palette { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; gap: 8px; }
+.wedding-palette .dress-swatch { flex-direction: column; align-items: center; gap: 6px; text-align: center; line-height: 1.35; min-width: 0; }
 .dress-swatch.pastel-rose::before { background: #e8c7c9; }
 .dress-swatch.pastel-beige::before { background: #dccbb7; }
 .dress-swatch.pastel-blue::before { background: #c8dbe8; }

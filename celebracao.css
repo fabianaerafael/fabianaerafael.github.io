@@ -103,12 +103,19 @@ main section { padding: 70px 0; }
 .page-dress .grid-2 { gap: 48px; }
 .page-dress .info-block { border-top: 1px solid var(--line); }
 .page-dress .info-block .meta-item:first-child { border-top: 0; }
-.dress-palette { display: flex; gap: 24px; margin: 22px 0; }
+.dress-palette { display: flex; flex-wrap: wrap; gap: 24px; margin: 22px 0; }
 .dress-swatch { display: flex; align-items: center; gap: 10px; font-size: .875rem; }
 .dress-swatch::before { content: ""; width: 36px; height: 36px; border: 1px solid #cdbfb0; border-radius: 50%; background: white; }
 .dress-swatch.off-white::before { background: #f7f2e9; }
-.dress-reference { margin: 28px 0 0; }
-.dress-reference img { display: block; width: 100%; border-radius: 6px; }
+.dress-swatch::before { flex-shrink: 0; }
+.wedding-palette { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 20px; }
+.dress-swatch.pastel-rose::before { background: #e8c7c9; }
+.dress-swatch.pastel-beige::before { background: #dccbb7; }
+.dress-swatch.pastel-blue::before { background: #c8dbe8; }
+.dress-swatch.pastel-sage::before { background: #ccd8c5; }
+.palette-help { color: var(--muted); font-size: .875rem; margin: -8px 0 16px; }
+.dress-reference { width: 100%; max-width: 760px; margin: 36px auto 0; }
+.dress-reference img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .dress-reference figcaption { margin-top: 10px; font-size: .875rem; color: var(--muted); }
 .page-dress .hero .hero-card { grid-template-columns: 1fr; max-width: 760px; margin: 0 auto; text-align: center; }
 .page-dress .hero-monogram { margin-left: auto; margin-right: auto; }

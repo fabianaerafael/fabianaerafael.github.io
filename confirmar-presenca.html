@@ -120,8 +120,10 @@
   <link rel="stylesheet" href="navigation.css">
   <link rel="stylesheet" href="identidade.css?v=20261015-4">
   <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="celebracao.css?v=20261201-1">
 </head>
-<body>
+<body class="page-rsvp">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="index.html" class="brand"><img src="monograma-fr.webp" width="33" height="40" alt=""><span>Fabiana &amp; Rafael</span></a>
@@ -144,7 +146,7 @@
     </div>
   </header>
 
-  <main class="container">
+  <main class="container" id="conteudo">
     <div class="intro">
       <img class="hero-monogram" src="monograma-fr.webp" width="60" height="72" alt="Monograma de Fabiana e Rafael">
       <span class="eyebrow">Fabiana &amp; Rafael • setembro de 2027</span>
@@ -187,7 +189,7 @@
           </div>
         </fieldset>
         <fieldset>
-          <legend>Casamento · 25/09</legend>
+          <legend>Casamento · 25/09 · 15h</legend>
           <p class="event-help">Quantas pessoas do seu grupo irão ao casamento?</p>
           <div class="fields">
             <div class="field">
@@ -211,7 +213,10 @@
   </main>
   <footer class="footer container">
     <div class="divider"></div>
-    <p>Com carinho, Fabiana &amp; Rafael.</p>
+    <img class="footer-monogram" src="monograma-fr.webp" width="48" height="58" loading="lazy" alt="">
+    <p>Com carinho,</p>
+    <p class="footer-signature">Fabiana e Rafael</p>
+    <p class="footer-date">25 de setembro de 2027 · Alagoas</p>
   </footer>
   <script>
     const form = document.getElementById('rsvp-form');
@@ -242,6 +247,7 @@
       }
     });
   </script>
-  <script src="navigation.js" defer></script>
+  <script src="navigation.js?v=20261201-1" defer></script>
+  <script src="celebracao.js?v=20261201-1" defer></script>
 </body>
 </html>

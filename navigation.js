@@ -37,6 +37,6 @@
     if (event.target.closest('a')) closeMenu();
   });
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 1000) closeMenu();
+    if (window.innerWidth > 1180) closeMenu();
   });
 })();

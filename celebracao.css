@@ -109,7 +109,7 @@ main section { padding: 70px 0; }
 .dress-swatch.off-white::before { background: #f7f2e9; }
 .dress-swatch::before { flex-shrink: 0; }
 .wedding-palette { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; gap: 8px; }
-.wedding-palette .dress-swatch { flex-direction: column; align-items: center; gap: 6px; text-align: center; line-height: 1.35; min-width: 0; }
+.dress-palette .dress-swatch { flex-direction: column; align-items: center; gap: 6px; text-align: center; line-height: 1.35; min-width: 0; }
 .dress-swatch.pastel-rose::before { background: #e8c7c9; }
 .dress-swatch.pastel-beige::before { background: #dccbb7; }
 .dress-swatch.pastel-blue::before { background: #c8dbe8; }

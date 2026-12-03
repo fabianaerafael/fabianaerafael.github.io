@@ -140,11 +140,6 @@ fieldset {
   border-radius: 14px;
 }
 
-.rsvp-callout {
-  background: #f8eee7;
-  border-color: #e3cfc2;
-}
-
 .eyebrow {
   background: #eee1d5;
   color: var(--accent-dark);
@@ -373,7 +368,6 @@ textarea:focus-visible { outline-color: var(--accent); }
   .hero-monogram { width: 48px; height: 58px; }
   .venue-sketch { padding: 2px 0 12px; }
   .hero-actions .btn { width: auto; }
-  .rsvp-callout .btn { align-self: flex-start; }
   #data .countdown { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   #data .countdown-number { font-size: clamp(1.5rem, 7vw, 1.85rem); }
   #data .countdown-label { font-size: 0.58rem; letter-spacing: 0.04em; }

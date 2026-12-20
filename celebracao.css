@@ -60,13 +60,13 @@ main section { padding: 70px 0; }
 .venue-sketch figcaption { font-size: .875rem; }
 .venue-details { padding-top: 24px; border-top: 1px solid var(--line); }
 .venue-details > .hotel-list:first-child { padding-right: 25px; }
-.event-row { display: grid; grid-template-columns: minmax(0, 1fr) max-content; align-items: baseline; gap: 8px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.event-row { display: grid; grid-template-columns: minmax(0, 1fr) 9rem; align-items: baseline; gap: 8px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .event-row:last-child { border-bottom: 0; }
 .event-row .meta-label { grid-column: 1 / -1; display: block; margin: 0 0 4px; text-align: left; }
 .event-row .event-full, .event-row .event-note { grid-column: 1 / -1; }
 .event-row .event-note { margin: 0; color: var(--muted); }
 .event-row strong { margin: 0; font-family: var(--serif); font-size: 1.4rem; font-weight: 500; line-height: 1.4; }
-.event-row time { justify-self: end; text-align: right; white-space: nowrap; color: var(--accent); font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.event-row time { justify-self: start; text-align: left; white-space: nowrap; color: var(--accent); font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
 .venue-status { padding: 22px 0 0; margin-top: 12px; border-top: 1px solid var(--line); font-size: .95rem; color: var(--muted); }
 #fotos { background: #ece2d7; }
 #fotos .section-text { max-width: none; }

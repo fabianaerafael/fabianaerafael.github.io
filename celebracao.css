@@ -63,10 +63,13 @@ main section { padding: 70px 0; }
 .event-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .event-row:last-child { border-bottom: 0; }
 .event-row .meta-label { grid-column: 1 / -1; }
+.event-row .event-full, .event-row .event-note { grid-column: 1 / -1; }
+.event-row .event-note { margin: 0; color: var(--muted); }
 .event-row strong { font-family: var(--serif); font-size: 1.4rem; font-weight: 500; }
 .event-row time { color: var(--accent); font-family: var(--serif); font-size: 1.2rem; }
 .venue-status { padding: 22px 0 0; margin-top: 12px; border-top: 1px solid var(--line); font-size: .95rem; color: var(--muted); }
 #fotos { background: #ece2d7; }
+#fotos .section-text { max-width: none; }
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .gallery-shot { padding: 0; margin: 0; background: transparent; border: 0; cursor: zoom-in; overflow: hidden; border-radius: 6px; aspect-ratio: 4 / 3; }
 .gallery-shot:first-child { grid-column: span 3; aspect-ratio: 2.3 / 1; }
